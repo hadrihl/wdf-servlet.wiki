@@ -1,5 +1,10 @@
 Welcome to the wdf-servlet!
 
+### System Design
+
+* frontend: Vanilla HTML5 + JSP
+* backend: Java Servlet + MySQL
+
 ### Features
 
 * Registration
