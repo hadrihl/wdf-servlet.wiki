@@ -3,7 +3,7 @@ Welcome to the wdf-servlet!
 ### System Design
 
 * frontend: Vanilla HTML5 + JSP
-* backend: Java Servlet + MySQL
+* backend: Apache Tomcat (web engine) + Java Servlet + MySQL
 
 ### Features
 
